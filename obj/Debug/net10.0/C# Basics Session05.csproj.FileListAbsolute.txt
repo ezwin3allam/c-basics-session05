@@ -1,0 +1,15 @@
+D:\route\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.GeneratedMSBuildEditorConfig.editorconfig
+D:\route\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.AssemblyInfoInputs.cache
+D:\route\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.AssemblyInfo.cs
+D:\route\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.csproj.CoreCompileInputs.cache
+D:\route\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.exe
+D:\route\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.deps.json
+D:\route\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.runtimeconfig.json
+D:\route\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.dll
+D:\route\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.pdb
+D:\route\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.dll
+D:\route\C# Basics Session05\obj\Debug\net10.0\refint\C# Basics Session05.dll
+D:\route\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.pdb
+D:\route\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.genruntimeconfig.cache
+D:\route\C# Basics Session05\obj\Debug\net10.0\ref\C# Basics Session05.dll
+D:\route\C# Basics Session05\obj\Debug\net10.0\C# Basic.F36C672C.Up2Date
